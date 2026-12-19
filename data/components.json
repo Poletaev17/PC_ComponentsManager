@@ -1,10 +1,1 @@
-[
-    {
-        "id": 1,
-        "category": "Процессор",
-        "name": "Ryzen 5 5600",
-        "manufacturer": "AMD",
-        "price": 10000.0,
-        "specifications": "AM4"
-    }
-]
+[]
