@@ -53,7 +53,6 @@ CATEGORY_FIELDS = {
 
 
 def read_number(prompt, number_type=float, minimum=0):
-    """Запрашивает число и повторяет ввод, пока значение не станет корректным."""
     while True:
         value = input(prompt).strip().replace(",", ".")
         try:
